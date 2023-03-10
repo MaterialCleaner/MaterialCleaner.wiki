@@ -4,8 +4,6 @@
 
 ## Magisk 用户安装方式
 
-1. 跟随 [Magisk 安装说明](https://topjohnwu.github.io/Magisk/install.html)安装 Magisk；
+1. 点击 Magisk 主页右上角的设置，打开 Zygsik 选项，重启手机；
 
-1. 点右上角的设置，打开 Zygsik 选项，重启手机；
-
-1. 点右下角的模块，点击从本地安装，选择刚才下载的模块文件，重启手机。
+1. 点击 Magisk 主页右下角的模块，点击从本地安装，选择刚才下载的模块文件，重启手机。
