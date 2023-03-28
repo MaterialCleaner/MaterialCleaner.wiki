@@ -19,3 +19,25 @@
 * [功能](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Zygisk-%E6%A8%A1%E5%9D%97%E5%8A%9F%E8%83%BD)
 
 * [安装](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Zygisk-%E6%A8%A1%E5%9D%97%E5%AE%89%E8%A3%85)
+
+***
+
+# Cleaner Service
+
+* [Storage Redirect](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Storage-Redirect)
+
+1. [Start To Use Storage Redirect](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Start-To-Use-Storage-Redirect)
+
+1. [Description of Mount](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Description-of-Mount)
+
+1. [Manually Edit Mount Rules](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Manually-Edit-Mount-Rules)
+
+1. [Rule Creation Wizard](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Rule-Creation-Wizard)
+
+* [File System Record](https://github.com/MaterialCleaner/MaterialCleaner/wiki/File-System-Record)
+
+## Zygisk Module
+
+* [Features](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Zygisk-Module-Features)
+
+* [Installation](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Install-Zygisk-Module)
