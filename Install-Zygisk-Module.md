@@ -1,6 +1,6 @@
 ## Download
 
-Open [this link that records the latest version of the module information](https://materialcleaner.github.io/MaterialCleaner/releases/module.json), find the line contains "zipUrl", and the content within quotation marks behind it are the download link of the latest version of the module .
+Open [this link that records information of the latest module](https://materialcleaner.github.io/MaterialCleaner/releases/module.json), find the line contains "zipUrl", and the content within quotation marks behind it are the download link of the latest version of the module .
 
 ## Install with Magisk
 
