@@ -1,6 +1,6 @@
 ## How do the mount rules come from?
 
-On the [previous page](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Description-of-Mount) we have described mount, and mount rule is a combination of a series of mounts.
+On the [previous page](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Description-of-Mount) we have described mount. Mount rules are a combination of a series of mounts.
 
 ## What efforts has Cleaner made to reduce the difficulty of using mount rules?
 
