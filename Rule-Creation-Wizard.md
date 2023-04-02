@@ -2,9 +2,9 @@ The wizard lists the issues that need to be considered when writing mount rules 
 
 ### The app does not need to access all files in external storage
 
-Redirect app access to shared storage to their external cache. The cache may be deleted by the Android system or by cleanup feature. If the app saves useful data in the shared storage, the application's access to the shared storage space should be redirected to app-specific dirs to store files persistently.
+Redirect app access to shared storage to their external cache. The cache may be deleted by the Android system or by cleanup feature. If the app saves valuable data in the shared storage, the application's access to the shared storage space should be redirected to app-specific dirs to store files persistently.
 
-### The app saves useful data in shared storage
+### The app saves valuable data in shared storage
 
 Redirect app access to shared storage to their external app-specific dirs.
 
