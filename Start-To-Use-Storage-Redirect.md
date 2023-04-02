@@ -20,4 +20,4 @@ It is worth mentioning that storage redirect mainly restricts the app to use the
 
 ## Optimization For Media Files
 
-The Android system provides [Media Store](https://developer.android.com/reference/android/provider/MediaStore) to facilitate apps to retrieve media files from the device. After you grant Cleaner sufficient permissions ([Install Zygisk module](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Install-Zygisk-Module)), Cleaner can be aware of such behavior and show prompts when storage redirect prevents your app from interacting with the media store.
+The Android system provides [Media Store](https://developer.android.com/reference/android/provider/MediaStore) to facilitate apps to retrieve media files from the device. After you grant Cleaner sufficient permissions ([Install Zygisk module](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Install-Zygisk-Module)), Cleaner can be aware of such behavior and show prompts when storage redirect prevents apps from interacting with the media store.
