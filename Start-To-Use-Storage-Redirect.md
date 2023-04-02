@@ -2,9 +2,9 @@ You can find explanations of various terms related to storage space in [Android 
 
 ## Initial Configuration
 
-New users can apply the template to all third-party apps in need first(or use the rules shared by other users). The default template will redirect the app's access to the shared storage to its external cache. If some of the apps you use save valuable data in the shared storage (for instance, the map app may save offline maps, and the translation app may save offline dictionaries), you need to open the settings of the corresponding app and check "the app saves useful data in shared storage" option, as shown in the figure below. Later, you need either to manually migrate the files saved by these apps or re-download them in these apps, which cannot be done automatically by Cleaner.
+New users can apply the template to all third-party apps in need first(or use the rules shared by other users). The default template will redirect the app's access to the shared storage to its external cache. If some of the apps you use save valuable data in the shared storage (for instance, the map app may save offline maps, and the translation app may save offline dictionaries), you need to open the settings of the corresponding app and check "the app saves valuable data in shared storage" option, as shown in the figure below. Later, you need either to manually migrate the files saved by these apps or re-download them in these apps, which cannot be done automatically by Cleaner.
 
-![1](https://user-images.githubusercontent.com/46047320/228210600-782dd6a8-ad41-425c-b55b-789bdc92d03d.jpg)
+![1](https://user-images.githubusercontent.com/46047320/229330049-9ddbeef8-618a-42d1-a19b-8565859e4959.jpg)
 
 In this way, the initial configuration is complete.
 
