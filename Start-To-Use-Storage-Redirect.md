@@ -16,7 +16,7 @@ This question should be considered in two parts. First, which files should be st
 
 The second part is which files in the shared storage are often read by the apps? There are mainly media files and user-selected files.
 
-It is worth mentioning that storage redirect mainly restricts the app to use the path to access the file. Android also provides a series of ways to access files using [Uri](https://developer.android.com/reference/android/net/Uri?hl=en), which will not be affected by storage redirect.
+It is worth mentioning that storage redirect mainly restrict apps use paths to access files. The Android system also provides a series of ways to access files using [Uri](https://developer.android.com/reference/android/net/Uri?hl=en), which will not be affected by storage redirect.
 
 ## Optimization For Media Files
 
