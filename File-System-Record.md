@@ -1,4 +1,4 @@
-Record the file operations of apps. It provides a basis for writing the mounting rules and helps reduce the difficulty of using the app.
+Record the file operations of apps. It provides a basis for writing the mount rules and helps reduce the difficulty of using the app.
 
 Android S and above users need to install [Media-Provider-Manager](https://github.com/MaterialCleaner/Media-Provider-Manager) and activate it using [LSPosed](https://github.com/LSPosed/LSPosed) to record file operations in app-specific storage.
 
