@@ -1,4 +1,4 @@
-You can find explanations of various terms related to storage space in [Android Developer Documentation](https://developer.android.com/training/data-storage).
+You can find explanations of various terms related to storage in [Android Developer Documentation](https://developer.android.com/training/data-storage).
 
 ## Initial Configuration
 
