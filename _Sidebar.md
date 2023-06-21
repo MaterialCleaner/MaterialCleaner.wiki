@@ -12,6 +12,8 @@
 
 1. [规则制作向导](https://github.com/MaterialCleaner/MaterialCleaner/wiki/%E8%A7%84%E5%88%99%E5%88%B6%E4%BD%9C%E5%90%91%E5%AF%BC)
 
+1. [排查挂载异常问题](https://github.com/MaterialCleaner/MaterialCleaner/wiki/%E6%8E%92%E6%9F%A5%E6%8C%82%E8%BD%BD%E5%BC%82%E5%B8%B8%E9%97%AE%E9%A2%98)
+
 * [文件系统记录](https://github.com/MaterialCleaner/MaterialCleaner/wiki/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E8%AE%B0%E5%BD%95)
 
 ## Zygisk 模块
