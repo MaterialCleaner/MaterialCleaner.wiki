@@ -36,6 +36,8 @@
 
 1. [Rule Creation Wizard](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Rule-Creation-Wizard)
 
+1. [Troubleshoot Mount Exceptions](https://github.com/MaterialCleaner/MaterialCleaner/wiki/Troubleshoot-Mount-Exceptions)
+
 * [File System Record](https://github.com/MaterialCleaner/MaterialCleaner/wiki/File-System-Record)
 
 ## Zygisk Module
