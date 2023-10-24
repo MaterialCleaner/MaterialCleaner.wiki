@@ -30,7 +30,7 @@ When Cleaner mounts, it needs to ensure that the source file systems are directo
 
 This indicates that the source directory was deleted. If these directories are empty when the app is closed, the Cleaner service will delete them automatically, so please do not delete these directories. In addition, Cleaner's cleanup feature will automatically exclude these directories.
 
-### Remounted
+### Remounting
 
 There are many reasons for this problem.
 * The most direct reason is that other programs called [mount](https://man7.org/linux/man-pages/man2/mount.2.html) or [umount2](https://man7.org/ linux/man-pages/man2/umount.2.html).
